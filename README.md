@@ -18,11 +18,11 @@ Full-stack developer from Karwar, India. I build web apps with AI built in, desk
 
 ### Tech I use
 
-**Languages:** PHP · JavaScript · HTML · CSS · SQL
-**Backend & data:** Node.js · MySQL · MongoDB
-**Desktop:** Electron
-**AI:** Gemini API · Ollama (local LLMs) · AI-assisted development
-**Games:** Unity · Godot
+- **Languages:** PHP · JavaScript · HTML · CSS · SQL
+- **Backend & data:** Node.js · MySQL · MongoDB
+- **Desktop:** Electron
+- **AI:** Gemini API · Ollama (local LLMs) · AI-assisted development
+- **Games:** Unity · Godot
 
 ### Find me
 
