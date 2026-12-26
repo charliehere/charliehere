@@ -1,6 +1,6 @@
 ## Hi, I'm Kartik 👋
 
-Full-stack developer from Karwar, India. I build web apps with AI built in, desktop tools for streamers, and games in my spare time. See everything at **[charliehere.github.io](https://charliehere.github.io)**.
+Full-stack developer based in Bengaluru, India. I build web apps with AI built in, desktop tools for streamers, and games in my spare time. See everything at **[charliehere.github.io](https://charliehere.github.io)**.
 
 - MCA graduate (VTU, 2026), BCA (Karnatak University, 2024)
 - 1.5 years freelancing as the only developer behind live business sites and a property CRM
